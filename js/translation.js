@@ -198,6 +198,13 @@ const translations = {
                 title: "Source:",
             }
         },
+        imprint: {
+            title: "Legal Notice",
+            header1: "Imprint",
+            header2: "Contact",
+            header3: "Responsibilities",
+            source: "Source: https://www.e-recht24.de"
+        }
     },
 
     de: {
@@ -396,6 +403,13 @@ const translations = {
             source: {
                 title: "Quelle:",
             }
+        },
+        imprint: {
+            title: "Rechtliche Hinweise",
+            header1: "Impressum",
+            header2: "Kontakt",
+            header3: "Verantwortlichkeiten",
+            source: "Quelle: https://www.e-recht24.de"
         }
     }
 };
