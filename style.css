@@ -1283,6 +1283,23 @@ body.popup-open {
     cursor: pointer;
 }
 
+.custom-checkbox::before {
+    content: "";
+    position: absolute;
+    left: -3.5px;
+    top: -5px;
+    width: 23px;
+    height: 23px;
+    border-radius: 50%;
+    background: rgba(61, 207, 182, 0.3);
+    opacity: 0;
+    transition: opacity 0.2s ease;
+}
+
+.custom-checkbox:hover::before {
+    opacity: 1;
+}
+
 .error-message {
     position: absolute;
     left: 52px;
