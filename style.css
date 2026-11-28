@@ -1300,6 +1300,19 @@ body.popup-open {
     opacity: 1;
 }
 
+.custom-checkbox::after {
+    content: "";
+    position: absolute;
+    display: block;
+    left: 4px;
+    top: 0px;
+    width: 6px;
+    height: 11px;
+    border: solid #3dcfb6;
+    border-width: 0 2px 2px 0;
+    transform: rotate(45deg);
+}
+
 .error-message {
     position: absolute;
     left: 52px;
