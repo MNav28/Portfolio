@@ -1266,6 +1266,11 @@ body.popup-open {
     width: 0;
 }
 
+.checkbox:focus-visible + .custom-checkbox {
+    outline: 2px solid white;
+    outline-offset: 3px;
+}
+
 /* .checkbox-container p span {
      color: #3dcfb6;
     cursor: pointer;
@@ -1311,6 +1316,11 @@ body.popup-open {
     border: solid #3dcfb6;
     border-width: 0 2px 2px 0;
     transform: rotate(45deg);
+    opacity: 0;
+}
+
+.checkbox:checked + .custom-checkbox::after {
+    opacity: 1;
 }
 
 .error-message {
