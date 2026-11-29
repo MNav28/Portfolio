@@ -1,5 +1,6 @@
 function initFormValidation() {
     checkName();
+    checkEmail();
 }
 
 
@@ -10,6 +11,17 @@ function checkName() {
 
     nameInput.addEventListener("input", () => {
         validateName();
+    });
+}
+
+
+function checkEmail() {
+    const emailInput = document.querySelector("#email");
+
+    emailInput.addEventListener("blur", validateEmail);
+
+    emailInput.addEventListener("input", () => {
+        validateEmail();
     });
 }
 
@@ -29,7 +41,18 @@ function validateName() {
 
 
 function validateEmail() {
+    const emailInput = document.querySelector("#email");
+    const errorMessage = emailInput.nextElementSibling;
+    const email = emailInput.value.trim();
+    const emailPattern = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
 
+    if (!emailPattern.test(email) || email.includes("..")) {
+        errorMessage.classList.remove("d-none");
+        return false;
+    }
+
+    errorMessage.classList.add("d-none");
+    return true;
 }
 
 
