@@ -1,60 +1,122 @@
+const contactForm = document.querySelector(".form-container");
+const submitButton = contactForm.querySelector(".submit-button button");
+const statusOverlay = document.querySelector(".contact-status-overlay");
+const statusMessage = document.querySelector("#contact-status");
+const statusContainer = document.querySelector(".contact-status-container");
+
+let statusTimeout;
+
 
 /**
  * Handles the contact form submission.
  *
  * @param {SubmitEvent} event
- * @returns {Promise<void>}
  */
 async function sendContactForm(event) {
     event.preventDefault();
 
-    const contactForm = document.querySelector(".form-container");
-    const submitButton = contactForm.querySelector(".submit-button button");
-    const statusMessage = document.querySelector("#contact-status");
-
     if (!validateForm()) {
         updateSubmitButton();
-        statusMessage.textContent = "Bitte überprüfe deine Eingaben.";
         return;
     }
 
     submitButton.disabled = true;
-    statusMessage.textContent = "Deine Nachricht wird gesendet ...";
 
     try {
-        // Formulardaten auslesen
-        const formData = getFormData();
-
-        // Daten an PHP senden
-        const result = await sendFormData(formData);
-
-        // Erfolgreiche Antwort
-        if (result.success) {
-            contactForm.reset();
-
-            // Fehlermeldungen ausblenden
-            document.querySelectorAll(".error-message").forEach((error) => {
-                error.classList.add("d-none");
-            });
-
-            statusMessage.textContent =
-                "Vielen Dank! Deine Nachricht wurde erfolgreich gesendet.";
-
-        } else {
-            throw new Error(
-                result.error || "Die Nachricht konnte nicht gesendet werden."
-            );
-        }
-
+        const result = await sendFormData(getFormData());
+        handleSubmissionResult(result);
     } catch (error) {
-        console.error("Contact form error:", error);
-
-        statusMessage.textContent =
-            "Leider ist ein Fehler aufgetreten. Bitte versuche es später erneut.";
-
+        handleSubmissionError(error);
     } finally {
         updateSubmitButton();
     }
+}
+
+
+/**
+ * Handles the result of the PHP request.
+ *
+ * @param {Object} result
+ */
+function handleSubmissionResult(result) {
+    if (!result.success) {
+        throw new Error(result.error || "Mailversand fehlgeschlagen.");
+    }
+
+    resetContactForm();
+    showStatusMessage(
+        "Vielen Dank! Deine Nachricht wurde erfolgreich gesendet.",
+        "success"
+    );
+}
+
+
+/**
+ * Handles errors during form submission.
+ *
+ * @param {Error} error
+ */
+function handleSubmissionError(error) {
+    console.error("Contact form error:", error);
+
+    showStatusMessage(
+        "Leider ist ein Fehler aufgetreten. Bitte versuche es später erneut.",
+        "error"
+    );
+}
+
+
+/**
+ * Resets the form and hides validation messages.
+ */
+function resetContactForm() {
+    contactForm.reset();
+    hideValidationErrors();
+}
+
+
+/**
+ * Hides all validation error messages.
+ */
+function hideValidationErrors() {
+    document.querySelectorAll(".error-message").forEach((error) => {
+        error.classList.add("d-none");
+    });
+}
+
+
+/**
+ * Displays a feedback message in the overlay.
+ *
+ * @param {string} message
+ * @param {"success" | "error"} type
+ */
+function showStatusMessage(message, type) {
+    statusMessage.textContent = message;
+    setStatusStyle(type);
+    statusOverlay.classList.add("is-visible");
+
+    clearTimeout(statusTimeout);
+    statusTimeout = setTimeout(hideStatusMessage, 2500);
+}
+
+
+/**
+ * Sets the visual style of the feedback message.
+ *
+ * @param {"success" | "error"} type
+ */
+function setStatusStyle(type) {
+    statusContainer.classList.remove("success", "error");
+    statusContainer.classList.add(type);
+}
+
+
+/**
+ * Hides the feedback overlay.
+ */
+function hideStatusMessage() {
+    statusOverlay.classList.remove("is-visible");
 }
 
 
@@ -64,14 +126,12 @@ async function sendContactForm(event) {
  * @returns {{name: string, email: string, message: string}}
  */
 function getFormData() {
-    const nameInput = document.querySelector("#name");
-    const emailInput = document.querySelector("#email");
-    const messageInput = document.querySelector("#message");
+    const formData = new FormData(contactForm);
 
     return {
-        name: nameInput.value.trim(),
-        email: emailInput.value.trim(),
-        message: messageInput.value.trim()
+        name: formData.get("name").trim(),
+        email: formData.get("email").trim(),
+        message: formData.get("message").trim()
     };
 }
 
@@ -85,30 +145,19 @@ function getFormData() {
 async function sendFormData(formData) {
     const response = await fetch("./contact_form_mail.php", {
         method: "POST",
-
-        headers: {
-            "Content-Type": "application/json"
-        },
-
+        headers: { "Content-Type": "application/json" },
         body: JSON.stringify(formData)
     });
 
-    // PHP liefert eine JSON-Antwort zurück
     const result = await response.json();
 
-    // HTTP-Fehler oder Fehler von PHP prüfen
     if (!response.ok || !result.success) {
-        throw new Error(
-            result.error || "Mail konnte nicht gesendet werden."
-        );
+        throw new Error(result.error || "Mail konnte nicht gesendet werden.");
     }
 
     return result;
 }
 
-
-// HTML-Formular auswählen
-const contactForm = document.querySelector(".form-container");
 
 // Submit-Event registrieren
 contactForm.addEventListener("submit", sendContactForm);

@@ -1266,7 +1266,7 @@ body.popup-open {
     width: 0;
 }
 
-.checkbox:focus-visible + .custom-checkbox {
+.checkbox:focus-visible+.custom-checkbox {
     outline: 2px solid white;
     outline-offset: 3px;
 }
@@ -1319,7 +1319,7 @@ body.popup-open {
     opacity: 0;
 }
 
-.checkbox:checked + .custom-checkbox::after {
+.checkbox:checked+.custom-checkbox::after {
     opacity: 1;
 }
 
@@ -1362,6 +1362,53 @@ body.popup-open {
     text-shadow: 0 0 1px #3dcfb6, 29ch 0 1px #3dcfb6;
     font-family: 'Karla', Arial, Helvetica, sans-serif;
     font-size: 18px;
+}
+
+.contact-status-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    height: 100vh;
+    width: 100vw;
+    background-color: #0009;
+    justify-content: center;
+    align-items: center;
+    z-index: 999;
+
+    display: flex;
+    opacity: 0;
+    visibility: hidden;
+    pointer-events: none;
+
+    transition: opacity .4s ease, visibility .4s ease;
+}
+
+.contact-status-overlay.is-visible {
+    opacity: 1;
+    visibility: visible;
+}
+
+.contact-status-container {
+    background: #3dcfb6;
+    color: #2d3748;
+    padding: 32px;
+    border-radius: 10px;
+    text-align: center;
+    width: 600px;
+    max-width: 90%;
+    box-shadow: 0 4px 20px #0003;
+    border: 3px solid white;
+    font-family: 'Karla', Arial, Helvetica, sans-serif;
+}
+
+.contact-status-container.success {
+    background: #3dcfb6;
+    color: #2d3748;
+}
+
+.contact-status-container.error {
+    background: #ff6b6b;
+    color: white;
 }
 
 .footer-container {

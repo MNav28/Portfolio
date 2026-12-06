@@ -17,7 +17,7 @@
     <div class="wrapper">
 
         <div id="header-container"></div>
-        
+
         <!-- <header>
             <div class="desktop-header">
                 <div class="header-left-container">
@@ -448,7 +448,8 @@
                     <div class="input-container">
                         <input type="text" id="name" name="name" minlength="2" required placeholder="Enter your name"
                             data-i18n-placeholder="contact.formNamePlaceholder">
-                        <p class="error-message d-none" data-i18n="contact.errorName">Oops! it seems like your name is missing.</p>
+                        <p class="error-message d-none" data-i18n="contact.errorName">Oops! it seems like your name is
+                            missing.</p>
                     </div>
                     <label for="email">
                         <p data-i18n="contact.formEmail">What's your email?</p>
@@ -456,7 +457,8 @@
                     <div class="input-container">
                         <input type="text" id="email" name="email" required
                             pattern="[a-zA-Z0-9._%+\-]+@[a-zA-Z0-9.\-]+\.[a-zA-Z]{2,}" placeholder="youremail@email.de">
-                        <p class="error-message d-none" data-i18n="contact.errorEmail">Oops! Your email address is required.</p>
+                        <p class="error-message d-none" data-i18n="contact.errorEmail">Oops! Your email address is
+                            required.</p>
                     </div>
                     <label for="message">
                         <p data-i18n="contact.formMessage">How can I help you?</p>
@@ -465,7 +467,8 @@
                         <textarea rows="1" name="message" id="message" required minlength="5"
                             placeholder="Hello Michael, I am interested in..."
                             data-i18n-placeholder="contact.formMessagePlaceholder"></textarea>
-                        <p class="error-message d-none" data-i18n="contact.errorMessage">What do you need to develope?</p>
+                        <p class="error-message d-none" data-i18n="contact.errorMessage">What do you need to develope?
+                        </p>
                     </div>
                     <label class="checkbox-container">
                         <input type="checkbox" name="privacyPolicy" id="my-checkbox" class="checkbox">
@@ -487,7 +490,12 @@
                             <p data-i18n="contact.submit">Say Hello ;)</p>
                         </button>
                     </div>
-                    <p id="contact-status" role="status" aria-live="polite"></p>
+                    <div class="contact-status-overlay">
+                        <div class="contact-status-container">
+                            <p id="contact-status" role="status" aria-live="polite"></p>
+                        </div>
+                    </div>
+
 
                 </form>
             </div>
