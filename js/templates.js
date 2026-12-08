@@ -115,6 +115,21 @@ function renderHeader() {
             <div class="mobile-header d-none">
 
             </div>
+            <div class="mobile-burger-menu-overlay">
+                <nav class="mobile-burger-menu">
+                    <a href="#">Über mich</a>
+                    <a href="#">Skills</a>
+                    <a href="#">Projekte</a>
+                    <div class="switch-language">
+                        <div class="lang-btn-left active-language" onclick="changeLanguage('en')">
+                            <p>EN</p>
+                        </div>
+                        <div class="lang-btn-right inactive-language" onclick="changeLanguage('de')">
+                            <p>DE</p>
+                        </div>
+                    </div>
+                </nav>
+            </div>
 
         </header>
     `;
