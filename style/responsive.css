@@ -1,4 +1,5 @@
 @media (max-width: 480px) {
+
     /* CSS gilt für Viewports bis 480px */
     .hero-middle h1 {
         font-size: 62px;
@@ -6,7 +7,129 @@
 
     .hero-middle h2 {
         font-size: 24px;
+        white-space: nowrap;
     }
+
+    .desktop-header {
+        display: none;
+    }
+
+    .mobile-header {
+        display: flex;
+        padding: 0 24px;
+    }
+
+    .full-mail {
+        display: none;
+    }
+
+    .hero-buttons button {
+        min-width: 120px;
+    }
+
+    .hero-buttons button p {
+        font-size: 16px;
+    }
+
+    .above-the-fold {
+        /* grid-template-columns: 5% 90% 5%; */
+        grid-template-rows: auto 20%;
+    }
+
+   
+
+    /* .hero-middle {
+        grid-column: 1 / 4;
+        grid-row: 1;
+    } */
+
+    .banner-content {
+        font-size: 24px;
+    }
+
+    .wrapper {
+        padding: 0 16px;
+    }
+
+    .about-me-wrapper {
+        flex-direction: column;
+    }
+
+    .portrait {
+        width: 100%;
+        height: 100%;
+    }
+
+    .info h2 {
+        font-size: 48px;
+        text-align: center;
+    }
+
+    .info span {
+        font-size: 16px;
+    }
+
+    .info-row {
+        font-size: 16px;
+    }
+
+    .skill-left h2 {
+        font-size: 48px;
+        text-align: center;
+    }
+
+    .skill-introduction-text {
+        font-size: 16px;
+    }
+
+    .skill {
+        flex-direction: column;
+    }
+
+    .skill-right {
+        justify-content: center;
+    }
+
+    .projects-wrapper h2 {
+        font-size: 42px;
+    }
+
+    .single-project-name {
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 22px 0;
+    }
+
+    .technologies {
+        gap: 4px;
+    }
+
+    .project-section-name {
+        margin-bottom: 20px;
+    }
+
+    .feedback-wrapper h2 {
+        font-size: 24px;
+        text-align: center;
+    }
+
+    .contact-me-wrapper {
+        flex-direction: column;
+    }
+
+    .cm-left-container, .cm-right-container {
+        width: unset;
+    }
+
+    .cm-left-container h2 {
+        font-size: 32px;
+    }
+
+    .contact-question {
+        flex-direction: column;
+    }
+
+    
 
 
 
