@@ -725,7 +725,6 @@ header {
 }
 
 .single-project-name-left img {
-    display: none;
     object-fit: cover;
 }
 

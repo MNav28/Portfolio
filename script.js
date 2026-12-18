@@ -53,15 +53,19 @@ function setNavigationLinks() {
 function showProjectImage(event) {
     const projectName = event.currentTarget.dataset.project;
     const matchingImage = getProjectImage(projectName);
+    const arrow = event.currentTarget.querySelector('.single-project-name-left img');
 
     matchingImage.classList.add('active');
+    arrow.classList.remove('d-none');
 }
 
 function hideProjectImage(event) {
     const projectName = event.currentTarget.dataset.project;
     const matchingImage = getProjectImage(projectName);
+    const arrow = event.currentTarget.querySelector('.single-project-name-left img');
 
     matchingImage.classList.remove('active');
+    arrow.classList.add('d-none');
 }
 
 function getProjectImage(projectName) {
