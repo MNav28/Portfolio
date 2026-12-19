@@ -125,9 +125,9 @@ function renderHeader() {
             </div>
             <div class="mobile-burger-menu-overlay" onclick="closeBurgerMenuOnOverlay(event)">
                 <nav class="mobile-burger-menu">
-                    <a href="#">Über mich</a>
-                    <a href="#">Skills</a>
-                    <a href="#">Projekte</a>
+                    <a href="#about-me" onclick="closeBurgerMenu()" data-i18n="nav.about">About me</a>
+                    <a href="#skills" onclick="closeBurgerMenu()">Skills</a>
+                    <a href="#projects" onclick="closeBurgerMenu()" data-i18n="nav.projects">Projekte</a>
                     <div class="switch-language">
                         <div class="lang-btn-left active-language" onclick="changeLanguage('en')">
                             <p>EN</p>

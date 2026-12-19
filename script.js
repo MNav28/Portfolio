@@ -220,3 +220,8 @@ function closeBurgerMenuOnOverlay(event) {
         event.currentTarget.classList.remove('active');
     }
 }
+
+function closeBurgerMenu() {
+    const burgerOverlay = document.querySelector('.mobile-burger-menu-overlay');
+    burgerOverlay.classList.remove('active');
+}
