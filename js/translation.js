@@ -423,21 +423,27 @@ function changeLanguage(language) {
 }
 
 function updateLanguageButtons(language) {
-    const englishButton = document.querySelector(".lang-btn-left");
-    const germanButton = document.querySelector(".lang-btn-right");
+    const englishButtons = document.querySelectorAll(".lang-btn-left");
+    const germanButtons = document.querySelectorAll(".lang-btn-right");
 
     if (language === "en") {
-        englishButton.classList.add("active-language");
-        englishButton.classList.remove("inactive-language");
-
-        germanButton.classList.add("inactive-language");
-        germanButton.classList.remove("active-language");
+        englishButtons.forEach((btn) => {
+            btn.classList.add("active-language");
+            btn.classList.remove("inactive-language");
+        });
+        germanButtons.forEach((btn) => {
+            btn.classList.add("inactive-language");
+            btn.classList.remove("active-language");
+        });
     } else {
-        germanButton.classList.add("active-language");
-        germanButton.classList.remove("inactive-language");
-
-        englishButton.classList.add("inactive-language");
-        englishButton.classList.remove("active-language");
+        germanButtons.forEach((btn) => {
+            btn.classList.add("active-language");
+            btn.classList.remove("inactive-language");
+        });
+        englishButtons.forEach((btn) => {
+            btn.classList.add("inactive-language");
+            btn.classList.remove("active-language");
+        });
     }
 }
 
