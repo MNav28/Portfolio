@@ -209,3 +209,14 @@ function prevCard() {
 
     updateFeedbackCards();
 }
+
+function openBurgerMenu() {
+    const burgerMenu = document.querySelector('.mobile-burger-menu-overlay');
+    burgerMenu.classList.toggle('active');
+}
+
+function closeBurgerMenuOnOverlay(event) {
+    if (event.target === event.currentTarget) {
+        event.currentTarget.classList.remove('active');
+    }
+}

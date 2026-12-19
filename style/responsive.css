@@ -33,6 +33,7 @@
 
     .above-the-fold {
         /* grid-template-columns: 5% 90% 5%; */
+        grid-template-columns: 0% 90% 0%;
         grid-template-rows: auto 20%;
     }
 
@@ -160,9 +161,14 @@
         text-align: center;
     }
 
+    body:has(.mobile-burger-menu-overlay.active) {
+        overflow: hidden;
+    }
+}
 
 
-
-
-
+@media (min-width: 769px) {
+    .mobile-burger-menu-overlay {
+        display: none;
+    }
 }

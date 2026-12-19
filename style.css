@@ -1544,6 +1544,12 @@ section a {
     transition: opacity 0.25s ease, visibility 0.25s ease;
 }
 
+.mobile-burger-menu-overlay.active {
+    opacity: 1;
+    visibility: visible;
+    pointer-events: auto;
+}
+
 .mobile-burger-menu {
     display: flex;
     flex-direction: column;
@@ -1572,6 +1578,10 @@ section a {
     height: 100px;
     margin: 0 auto;
     padding: 0 64px;
+}
+
+.burger-menu-icon {
+    cursor: pointer;
 }
 
 .d-none {
