@@ -300,6 +300,22 @@ header {
     height: 32px;
 }
 
+.mail-icon {
+    position: relative;
+    width: 32px;
+    height: 32px;
+}
+
+.mail-icon svg {
+    width: 32px;
+    height: 32px;
+    display: block;
+}
+
+.mail-icon:hover svg path {
+    fill: white;
+}
+
 .linkedin-icon {
     position: relative;
     width: 32px;

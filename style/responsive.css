@@ -23,6 +23,10 @@
         display: none;
     }
 
+    .mail-icon {
+        display: block;
+    }
+
     .hero-buttons button {
         min-width: 120px;
     }
