@@ -800,6 +800,7 @@ header {
 
 .popup-wrapper {
     display: flex;
+    flex-direction: column;
     max-width: 1200px;
     border: solid 1px #3dcfb6;
     border-radius: 16px;
@@ -812,6 +813,11 @@ header {
 
 body.popup-open {
     overflow: hidden;
+}
+
+.content-section {
+    display: flex;
+    gap: 32px;
 }
 
 .popup-right-container {
@@ -951,6 +957,12 @@ body.popup-open {
     color: #3dcfb6;
 }
 
+.popup-footer {
+    display: flex;
+    justify-content: space-between;
+    position: relative;
+}
+
 .next-project {
     display: flex;
     justify-content: center;
@@ -958,6 +970,9 @@ body.popup-open {
     gap: 16px;
     font-size: 18px;
     color: #3dcfb6;
+    position: absolute;
+    right: 0px;
+    bottom: -20px;
 }
 
 .next-project svg {
