@@ -241,8 +241,36 @@
         margin-top: 24px;
     }
 
-    .popup-left-container h2{
+    .popup-left-container h2 {
         font-size: 64px;
+    }
+
+
+    /*feedback cards*/
+
+    .feedback-cards {
+        width: 100%;
+    }
+
+    .single-card {
+        width: 100%;
+        padding: 32px 20px;
+        font-size: 16px;
+        text-align: start;
+    }
+
+    .quote {
+        top: -15px;
+        left: -14px;
+    }
+
+    .single-card svg {
+        width: 82px;
+        height: 36px;
+    }
+
+    .slider-buttons {
+        gap: 0px;
     }
 
 }
