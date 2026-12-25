@@ -273,6 +273,23 @@
         gap: 0px;
     }
 
+
+    /*form*/
+
+    .error-message {
+        font-size: 12px;
+        left: 22px;
+        top: calc(100% - 4px);
+    }
+
+    .form-container div>input {
+        padding-bottom: 10px;
+    }
+
+    .form-container div>textarea {
+        padding-bottom: 34px;
+    }
+
 }
 
 
