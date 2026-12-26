@@ -324,6 +324,13 @@
 }
 
 
+@media (min-width: 1024px) {
+    .project-hover-image {
+        display: block;
+    }
+}
+
+
 /* Kleine Displays mit geringer Höhe */
 /* @media (min-width: 360px) and (max-width: 400px) and (max-height: 700px) {
     .hero-left {
