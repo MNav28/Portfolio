@@ -578,7 +578,8 @@ header {
     padding: 32px;
     border-radius: 30px;
     gap: 40px;
-    max-width: 520px;
+    max-width: 100%;
+    /* max-width: 520px; */
     /* max-width: 50%; */
     width: 100%;
     /* flex: 0 1 520px; */
