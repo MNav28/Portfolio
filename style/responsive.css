@@ -670,6 +670,24 @@
         margin: 60px auto 0;
     }
 
+
+    /*impressum*/
+
+    .impressum-wrapper {
+        padding: 0 16px;
+    }
+
+    .impressum-main {
+        margin-bottom: 130px;
+        max-width: 500px;
+        margin: 0 auto;
+        width: 100%;
+    }
+
+    .imprint-headline {
+        font-size: 22px;
+    }
+
 }
 
 
@@ -738,7 +756,25 @@
         max-width: 660px;
         margin: 100px auto 0;
     }
-    
+
+
+    /*impressum*/
+
+    .impressum-wrapper {
+        padding: 0 16px;
+    }
+
+    .impressum-main {
+        margin-bottom: 130px;
+        max-width: 500px;
+        margin: 0 auto;
+        width: 100%;
+    }
+
+    .imprint-headline {
+        font-size: 28px;
+    }
+
 }
 
 
