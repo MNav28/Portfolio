@@ -298,6 +298,21 @@
         padding-bottom: 34px;
     }
 
+
+    /*impressum*/
+
+    .impressum-wrapper {
+        padding: 0 16px;
+    }
+
+    .impressum-main {
+        margin-bottom: 130px;
+    }
+
+    .imprint-headline {
+        font-size: 22px;
+    }
+
 }
 
 
@@ -659,9 +674,21 @@
 
 
 @media (min-width: 801px) and (max-width: 1150px) {
+    .desktop-header {
+        max-width: 660px;
+        width: 100%;
+        padding: 0;
+    }
+
+    .above-the-fold {
+        max-width: 660px;
+        margin: 0 auto;
+    }
+
     .about-me-wrapper {
         flex-direction: column;
-        margin: 144px auto 0;;
+        margin: 144px auto 0;
+        ;
     }
 
     .portrait {
@@ -711,9 +738,7 @@
         max-width: 660px;
         margin: 100px auto 0;
     }
-
-
-
+    
 }
 
 
