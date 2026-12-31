@@ -1191,6 +1191,8 @@ body.popup-open {
     /* color: #3dcfb6; */
     font-size: 64px;
     font-family: 'Fira Code', monospace;
+    hyphens: auto;
+    overflow-wrap: break-word;
 }
 
 .cm-left-container> :nth-child(3) {
