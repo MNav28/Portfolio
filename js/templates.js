@@ -174,13 +174,13 @@ function renderFooter() {
             <div class="footer-right">
                 <ul>
                     <li>
-                        <a target="_blank" href="#">Github</a>
+                        <a target="_blank" href="https://github.com/MNav28" rel="noopener noreferrer">Github</a>
                     </li>
                     <li>
-                        <a target="_blank" href="#">LinkedIn</a>
+                        <a target="_blank" href="https://linkedin.com/in/michaelnavarro3131" rel="noopener noreferrer">LinkedIn</a>
                     </li>
                     <li>
-                        <a target="_blank" href="#">Email</a>
+                        <a href="mailto:kontakt@michael-navarro.de">Email</a>
                     </li>
                     <li>
                         <a href="./imprint.html" data-i18n="footer.impressum">Legal Notice</a>
