@@ -232,7 +232,7 @@ function renderFooter() {
                     <p data-i18n="footer.location">Munich Germany</p>
                 </div>
             </div>
-            <p style="color: #3dcfb6; font-family: 'Fira Code';"> © Michael Navarro 2026 </p>
+            <p style="color: #3dcfb6; font-family: 'Fira Code';"> © Michael Navarro 2027 </p>
             <div class="footer-right">
                 <ul>
                     <li>
