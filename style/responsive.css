@@ -227,6 +227,10 @@
         flex-direction: column;
     }
 
+    .popup-button-wrapper {
+        display: flex;
+    }
+
     .next-project {
         position: static;
         align-self: flex-end;
@@ -555,7 +559,6 @@
     .next-project {
         position: static;
         align-self: flex-end;
-        margin-top: 24px;
     }
 
     .popup-left-container h2 {
@@ -678,6 +681,19 @@
     }
 
 
+    /*project popup*/
+
+    .popup-wrapper {
+        max-width: 600px;
+        width: 100%;
+        margin: 0 auto;
+    }
+
+    .popup-button-wrapper {
+        display: flex;
+    }
+
+
     /*impressum*/
 
     .impressum-wrapper {
@@ -740,6 +756,28 @@
         display: block;
     }
 
+    .popup-scroll-area {
+        height: 100%;
+        min-height: 0;
+        overflow-y: auto;
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+        gap: 32px;
+        margin-right: -13px;
+        padding-right: 38px;
+    }
+
+    .popup-footer {
+        flex-direction: column;
+    }
+
+    .next-project {
+        position: static;
+        align-self: flex-end;
+        margin-top: 0;
+    }
+
     .feedback-wrapper {
         max-width: 660px;
         margin: 60px auto 0;
@@ -762,6 +800,34 @@
     .footer-container {
         max-width: 660px;
         margin: 100px auto 0;
+    }
+
+
+    /*project popup*/
+
+    .popup-wrapper {
+        max-width: 650px;
+        width: 100%;
+        height: calc(100svh - 32px);
+        padding: 20px 16px;
+        margin: 0 auto;
+        justify-content: space-between;
+    }
+
+    .content-section {
+        flex-direction: column-reverse;
+    }
+
+    .popup-right-container {
+        gap: 24px;
+    }
+
+    .popup-left-container h2 {
+        font-size: 88px;
+    }
+
+    .project-name {
+        font-size: 52px;
     }
 
 
