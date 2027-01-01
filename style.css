@@ -14,14 +14,6 @@ body {
 }
 
 header {
-    /* height: 100px;
-    display: flex;
-    justify-content: space-between;
-    align-items: center; */
-
-
-    /* border: 1px solid yellow; */
-
     position: absolute;
     top: 0;
     left: 0;
@@ -138,13 +130,6 @@ header {
     font-family: 'Fira Code', monospace;
     transition: color 0.25s ease, -webkit-text-stroke 0.25s ease;
 }
-
-/* .logo img {
-    filter: invert(72%) sepia(42%) saturate(600%) hue-rotate(125deg);
-    width: 90px;
-    height: auto;
-} */
-
 
 .logo svg {
     /* width: 110px; */
@@ -389,36 +374,6 @@ header {
     transform-origin: center;
 }
 
-/* .banner-wrapper {
-    position: absolute;
-    bottom: 80px;
-    left: 50%;
-    transform: translateX(-50%);
-    width: 100vw;
-    /* width: 100%; */
-/*display: flex;
-    justify-content: center;
-}*/
-/*
-.banner {
-    display: flex;
-    justify-content: flex-start;
-    align-items: unset;
-    color: transparent;
-    font-size: 32px;
-    font-family: 'Karla', Arial, Helvetica, sans-serif;
-    width: 100%;
-    gap: 16px;
-    padding: 4px 8px;
-    background-color: #373a39;
-    white-space: nowrap;
-    opacity: .8;
-    transform: rotate(-3deg);
-    /* border: 1px solid red; */
-/*  animation: bannerTextSlide 10s linear infinite;
-    overflow: hidden;
-} */
-
 .banner-wrapper {
     position: absolute;
     bottom: 60px;
@@ -436,12 +391,6 @@ header {
     opacity: 0.8;
     animation: bannerTextSlide 20s linear infinite;
 }
-
-/* .banner-track {
-    display: flex;
-    width: max-content;
-    animation: bannerTextSlide 10s linear infinite;
-} */
 
 .banner-content {
     display: flex;
@@ -1404,6 +1353,16 @@ body.popup-open {
     text-shadow: 0 0 1px #3dcfb6, 29ch 0 1px #3dcfb6;
     font-family: 'Karla', Arial, Helvetica, sans-serif;
     font-size: 18px;
+}
+
+.form-container button:enabled:hover {
+    border-color: #3dcfb6;
+}
+
+.form-container button:enabled:hover p {
+    color: transparent;
+    transition: text-shadow 4s ease-in-out;
+    animation: buttonTextSlide 2s linear infinite;
 }
 
 .contact-status-overlay {
