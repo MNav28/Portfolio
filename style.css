@@ -1294,6 +1294,12 @@ body.popup-open {
     letter-spacing: 2px;
 }
 
+.checkbox-container a:hover {
+    color: white;
+    text-decoration: underline;
+    text-decoration-color: rgba(61, 207, 182, 1);
+}
+
 .checkbox-container .checkbox {
     position: absolute;
     opacity: 0;
