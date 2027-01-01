@@ -58,7 +58,11 @@ const translations = {
             errorName: "Oops! it seems like your name is missing.",
             errorEmail: "Oops! Your email address is required.",
             errorMessage: "What do you need to develope?",
-            submit: "Say Hello ;)"
+            submit: "Say Hello ;)",
+            status: {
+                success: "Thank you! Your message has been sent successfully.",
+                error: "Unfortunately, an error occurred. Please try again later."
+            }
         },
         footer: {
             position: "Web Developer",
@@ -264,7 +268,11 @@ const translations = {
             errorName: "Oops! Es scheint, als würde dein Name fehlen.",
             errorEmail: "Oops! Deine Email-Adresse wird benötigt.",
             errorMessage: "Was möchtest du entwickeln?",
-            submit: "Los geht's ;)"
+            submit: "Los geht's ;)",
+            status: {
+                success: "Vielen Dank! Deine Nachricht wurde erfolgreich gesendet.",
+                error: "Leider ist ein Fehler aufgetreten. Bitte versuche es später erneut."
+            }
         },
         footer: {
             position: "Web Entwickler",

@@ -44,10 +44,7 @@ function handleSubmissionResult(result) {
     }
 
     resetContactForm();
-    showStatusMessage(
-        "Vielen Dank! Deine Nachricht wurde erfolgreich gesendet.",
-        "success"
-    );
+    showStatusMessage("contact.status.success", "success");
 }
 
 
@@ -59,10 +56,7 @@ function handleSubmissionResult(result) {
 function handleSubmissionError(error) {
     console.error("Contact form error:", error);
 
-    showStatusMessage(
-        "Leider ist ein Fehler aufgetreten. Bitte versuche es später erneut.",
-        "error"
-    );
+    showStatusMessage("contact.status.error", "error");
 }
 
 
@@ -91,11 +85,10 @@ function hideValidationErrors() {
  * @param {string} message
  * @param {"success" | "error"} type
  */
-function showStatusMessage(message, type) {
-    statusMessage.textContent = message;
+function showStatusMessage(translationKey, type) {
+    statusMessage.textContent = getTranslation(translationKey);
     setStatusStyle(type);
     statusOverlay.classList.add("is-visible");
-
     clearTimeout(statusTimeout);
     statusTimeout = setTimeout(hideStatusMessage, 2500);
 }
