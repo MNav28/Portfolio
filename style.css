@@ -3,6 +3,7 @@ body {
     /* background: linear-gradient(45deg, #1c1c1c 0% 45%, #08463b 70% 100%); */
     background: linear-gradient(45deg, #1c1c1c 0% 55%, #08463b 100% 100%);
     overflow-x: hidden;
+    user-select: none;
 }
 
 .wrapper {
