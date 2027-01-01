@@ -42,7 +42,7 @@ const translations = {
         },
         contact: {
             title: "Contact me",
-            h2: "Lets's work together",
+            h2: "Let's work together",
             problemSolve: "Got a problem to solve?",
             content: "I'm always open to new opportunities and exciting projects where I can contribute my skills as a Frontend Developer. Whether you're looking to build a new website, improve an existing application, or have a problem that needs a solution, I'd be happy to hear from you. Let's talk about your ideas and see how I can contribute to your project. Feel free to get in touch. I'm looking forward to hearing from you! ",
             question: "Do you need a Frontend Developer?",
